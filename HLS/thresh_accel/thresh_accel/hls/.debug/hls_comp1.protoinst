@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"hls_comp1": {
+			"proto_instances": {
+			}
+		}
+	}
+}

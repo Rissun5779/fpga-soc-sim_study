@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Verilator Virtual Board (make sim)",
+            "type": "shell",
+            "command": "make sim",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Vivado Bitstream Headless (make bit)",
+            "type": "shell",
+            "command": "/me/ri/Data1/Xi/2/Vivado/bin/vivado -mode batch -nojournal -nolog -source APR/build.tcl",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Dec 13 19:10:13 2026
+| Host         : rissun57-HP-EliteBook-840-G2 running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_timing -max_paths 10 -file ./report/hls_comp1_timing_paths_synth.rpt
+| Design       : bd_0_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             7.904ns  (required time - arrival time)
+  Source:                 A[0]
+                            (input port)
+  Destination:            Gt[0]
+  Path Group:             **default**
+  Path Type:              Max at Slow Process Corner
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        2.096ns  (logic 0.150ns (7.156%)  route 1.946ns (92.844%))
+  Logic Levels:           1  (LUT2=1)
+  Output Delay:           0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  A[0]
+                         net (fo=2, unset)            0.973     0.973    bd_0_i/hls_inst/inst/A[0]
+                         LUT2 (Prop_lut2_I0_O)        0.150     1.123 r  bd_0_i/hls_inst/inst/Gt[0]_INST_0/O
+                         net (fo=0)                   0.973     2.096    Gt[0]
+                                                                      r  Gt[0]
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    <hidden>
+                         clock pessimism              0.000    10.000    <hidden>
+                         output delay                -0.000    10.000    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.000    <hidden>
+                         arrival time                          -2.096    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.904    <hidden>
+
+Slack (MET) :             7.930ns  (required time - arrival time)
+  Source:                 B[0]
+                            (input port)
+  Destination:            Eq[0]
+  Path Group:             **default**
+  Path Type:              Max at Slow Process Corner
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        2.070ns  (logic 0.124ns (5.990%)  route 1.946ns (94.010%))
+  Logic Levels:           1  (LUT2=1)
+  Output Delay:           0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  B[0]
+                         net (fo=2, unset)            0.973     0.973    bd_0_i/hls_inst/inst/B[0]
+                         LUT2 (Prop_lut2_I1_O)        0.124     1.097 r  bd_0_i/hls_inst/inst/Eq[0]_INST_0/O
+                         net (fo=0)                   0.973     2.070    Eq[0]
+                                                                      r  Eq[0]
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    <hidden>
+                         clock pessimism              0.000    10.000    <hidden>
+                         output delay                -0.000    10.000    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.000    <hidden>
+                         arrival time                          -2.070    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.930    <hidden>
+
+Slack (MET) :             7.930ns  (required time - arrival time)
+  Source:                 A[0]
+                            (input port)
+  Destination:            Ls[0]
+  Path Group:             **default**
+  Path Type:              Max at Slow Process Corner
+  Requirement:            10.000ns  (MaxDelay Path 10.000ns)
+  Data Path Delay:        2.070ns  (logic 0.124ns (5.990%)  route 1.946ns (94.010%))
+  Logic Levels:           1  (LUT2=1)
+  Output Delay:           0.000ns
+  Timing Exception:       MaxDelay Path 10.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 f  A[0]
+                         net (fo=2, unset)            0.973     0.973    bd_0_i/hls_inst/inst/A[0]
+                         LUT2 (Prop_lut2_I1_O)        0.124     1.097 r  bd_0_i/hls_inst/inst/Ls[0]_INST_0/O
+                         net (fo=0)                   0.973     2.070    Ls[0]
+                                                                      r  Ls[0]
+  -------------------------------------------------------------------    -------------------
+
+                         max delay                   10.000    10.000    <hidden>
+                         clock pessimism              0.000    10.000    <hidden>
+                         output delay                -0.000    10.000    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.000    <hidden>
+                         arrival time                          -2.070    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  7.930    <hidden>
+
+
+
+

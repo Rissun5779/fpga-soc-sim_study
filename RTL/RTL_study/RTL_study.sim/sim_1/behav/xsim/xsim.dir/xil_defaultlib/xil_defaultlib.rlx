@@ -1,0 +1,7 @@
+0.7
+2020.2
+Jun 16 2026
+11:12:08
+/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,uvm,,,,,,
+/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sim_1/new/tb_Comparator1.sv,1797157043,systemVerilog,,,,tb_Comparator1,,uvm,../../../../../../../Xilinx/2026.1/data/rsb/busdef,,,,,
+/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/Comparator1.sv,1797154366,systemVerilog,,/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sim_1/new/tb_Comparator1.sv,,Comparator1,,uvm,../../../../../../../Xilinx/2026.1/data/rsb/busdef,,,,,

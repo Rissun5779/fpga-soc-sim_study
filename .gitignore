@@ -1,0 +1,13 @@
+# 忽略大容量參考手冊 PDF
+Docs/**/*.pdf
+
+# 忽略 Verilator 與 C++ 編譯暫存檔
+obj_dir/
+*.o
+*.vcd
+
+# 忽略 Vivado 無 GUI 編譯產出與日誌檔
+build_vivado/
+*.log
+*.jou
+.Xil/

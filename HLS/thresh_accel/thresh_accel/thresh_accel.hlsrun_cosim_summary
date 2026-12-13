@@ -1,0 +1,226 @@
+<ENTRY>
+{
+ "thisFile": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/thresh_accel.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Sun Dec 13 18:53:47 2026",
+ "timestampMillis": "1797159227772",
+ "buildStep": {
+  "cmdId": "76fd471c-4af1-48e5-bf4c-321d01be85b9",
+  "name": "vitis-run",
+  "logFile": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/logs/thresh_accel.steps.log",
+  "commandLine": "/media/rissun57/Data1/Xilinx/2026.1/Vitis/bin/unwrapped/lnx64.o/vitis-run  --mode hls --cosim --config /media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/hls_config.cfg --work_dir thresh_accel ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/hls_config.cfg",
+   "--work_dir",
+   "thresh_accel"
+  ],
+  "iniFiles": [],
+  "cwd": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Sun Dec 13 18:53:47 2026",
+ "timestampMillis": "1797159227773",
+ "status": {
+  "cmdId": "76fd471c-4af1-48e5-bf4c-321d01be85b9",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233864",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "hls_comp1",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2026.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233866",
+ "buildStep": {
+  "cmdId": "368c9367-d0cb-4407-aa68-202f6438ff2b",
+  "name": "",
+  "logFile": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233866",
+ "status": {
+  "cmdId": "368c9367-d0cb-4407-aa68-202f6438ff2b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233867",
+ "report": {
+  "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/report/hls_comp1_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233867",
+ "report": {
+  "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233868",
+ "report": {
+  "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233868",
+ "report": {
+  "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:53:53 2026",
+ "timestampMillis": "1797159233868",
+ "report": {
+  "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Sun Dec 13 18:55:17 2026",
+ "timestampMillis": "1797159317758",
+ "status": {
+  "cmdId": "368c9367-d0cb-4407-aa68-202f6438ff2b",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Sun Dec 13 18:55:19 2026",
+ "timestampMillis": "1797159319726",
+ "status": {
+  "cmdId": "76fd471c-4af1-48e5-bf4c-321d01be85b9",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:55:19 2026",
+ "timestampMillis": "1797159319736",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Sun Dec 13 18:55:19 2026",
+ "timestampMillis": "1797159319736",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

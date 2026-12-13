@@ -1,0 +1,377 @@
+{
+  "version": 3,
+  "compilationGroups": [
+    {
+      "language": "Verilog/SystemVerilog",
+      "library": "work",
+      "resources": [
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/ip/hdl/verilog/hls_comp1.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/hls_comp1.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_sim_netlist.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_stub.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/bd_0_sv.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/hdl/bd_0_wrapper.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0_sim_netlist.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0_stub.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/sim/bd_0_hls_inst_0.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/synth/bd_0_hls_inst_0.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/4904/hdl/verilog/hls_comp1.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/sim/bd_0.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/synth/bd_0.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/dataflow_monitor.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/file_agent/file_agent_pkg.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/file_agent/file_read_agent.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/file_agent/file_write_agent.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/file_agent/mem_model.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/glbl.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1.autotb.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_config.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_env.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_pkg_sequence_lib.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_reference_model.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_scoreboard.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_subsystem_monitor.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_subsystem_pkg.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/hls_comp1_subsystem/hls_comp1_virtual_sequencer.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_base_sequence.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_config.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_env.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_if.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_info.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_master_agent.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_master_driver.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_master_monitor.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_master_sequence.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_master_sequencer.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_monitor.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_pkg.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_random_sequence.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_slave_agent.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_slave_driver.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_slave_monitor.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_slave_sequence.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_slave_sequencer.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svr/svr_transfer.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svtb/hls_comp1_subsys_test_sequence_lib.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svtb/hls_comp1_test_lib.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svtb/misc_interface.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svtb/sv_module_top.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/sim/verilog/svtb/svtb_pkg.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/syn/verilog/hls_comp1.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.sim/sim_1/behav/xsim/glbl.v",
+          "hdlVersion": "Verilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sim_1/new/tb_Comparator1.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/Comparator1.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
+        }
+      ],
+      "overrideDirectives": {},
+      "undefineMacroNames": [],
+      "includePaths": [],
+      "includeFallbackToLocalDirectory": false,
+      "additionalEnvironmentVariables": {},
+      "libraryResourcesConfig": {
+        "libraryFolderMatchConfigs": [],
+        "searchStrategy": "DEFAULT"
+      },
+      "currentWorkingDirectory": "/media/rissun57/Data1/verilator-virt-fpga",
+      "inferOrder": true,
+      "inferLibrary": false,
+      "allowUndefineInitialDefine": false,
+      "allowUndefineAllInitialDefine": false,
+      "conditionalVariables": {},
+      "target": {
+        "project": "verilator-virt-fpga",
+        "version": "default",
+        "target": "rtl"
+      },
+      "shouldBeValidated": true,
+      "allowFuzzyIncludeLookup": true
+    },
+    {
+      "language": "VHDL",
+      "library": "work",
+      "resources": [
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/ip/hdl/vhdl/hls_comp1.vhd",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_sim_netlist.vhdl",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_stub.vhdl",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0_sim_netlist.vhdl",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/bd_0_hls_inst_0_stub.vhdl",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/vhdl/hls_comp1.vhd",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/syn/vhdl/hls_comp1.vhd",
+          "hdlVersion": "VHDL 2019",
+          "kind": "COMPILE_FILE"
+        }
+      ],
+      "overrideDirectives": {},
+      "undefineMacroNames": [],
+      "includePaths": [],
+      "includeFallbackToLocalDirectory": false,
+      "additionalEnvironmentVariables": {},
+      "libraryResourcesConfig": null,
+      "currentWorkingDirectory": "/media/rissun57/Data1/verilator-virt-fpga",
+      "inferOrder": true,
+      "inferLibrary": false,
+      "allowUndefineInitialDefine": false,
+      "allowUndefineAllInitialDefine": false,
+      "conditionalVariables": {},
+      "target": {
+        "project": "verilator-virt-fpga",
+        "version": "default",
+        "target": "rtl"
+      },
+      "shouldBeValidated": true
+    }
+  ]
+}

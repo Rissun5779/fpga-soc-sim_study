@@ -1,0 +1,10 @@
+{
+    "name": "verilator-virt-fpga",
+    "targets": {
+        "rtl": {
+            "libraryMapping": {
+                "": "work"
+            }
+        }
+    }
+}

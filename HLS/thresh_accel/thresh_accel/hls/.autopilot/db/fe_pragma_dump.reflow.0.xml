@@ -1,0 +1,15 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base" off="0" region="0" recursive="0"/>
+<pragma file="Xilinx/2026.1/Vitis/common/technology/autopilot/etc/ap_common.h" line="530" pragmaType="inline" parentfunction="ssdm_int<1, false>::ssdm_int" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator==" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator<" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::operator>" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint" off="0" region="0" recursive="0"/>
+<pragma file="../thresh_accel.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="hls_comp1" mode="ap_ctrl_none" name="ap_ctrl_none"/>
+<pragma file="../thresh_accel.cpp" line="9" pragmaType="interface" parentfunction="hls_comp1" mode="ap_none" port="A" name="" register="0"/>
+<pragma file="../thresh_accel.cpp" line="10" pragmaType="interface" parentfunction="hls_comp1" mode="ap_none" port="B" name="" register="0"/>
+<pragma file="../thresh_accel.cpp" line="11" pragmaType="interface" parentfunction="hls_comp1" mode="ap_none" port="Gt" name="" register="0"/>
+<pragma file="../thresh_accel.cpp" line="12" pragmaType="interface" parentfunction="hls_comp1" mode="ap_none" port="Eq" name="" register="0"/>
+<pragma file="../thresh_accel.cpp" line="13" pragmaType="interface" parentfunction="hls_comp1" mode="ap_none" port="Ls" name="" register="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::checkOverflowBaseC" off="0" region="0" recursive="0"/>
+</pragmas>

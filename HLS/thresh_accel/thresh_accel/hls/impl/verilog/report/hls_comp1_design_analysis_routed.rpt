@@ -1,0 +1,89 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Dec 13 19:22:24 2026
+| Host         : rissun57-HP-EliteBook-840-G2 running 64-bit Ubuntu 24.04.4 LTS
+| Command      : report_design_analysis -file ./report/hls_comp1_design_analysis_routed.rpt
+| Design       : bd_0_wrapper
+| Device       : xc7z020
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Design Analysis
+
+Table of Contents
+-----------------
+1. Setup Path Characteristics 1-1
+2. Logic Level Distribution
+3. Placer Final Level Congestion Reporting
+4. Initial Estimated Router Congestion Reporting
+
+1. Setup Path Characteristics 1-1
+---------------------------------
+
++---------------------------+------------------+
+|      Characteristics      |      Path #1     |
++---------------------------+------------------+
+| Requirement               | 10.000           |
+| Path Delay                | 2.096            |
+| Logic Delay               | 0.150(8%)        |
+| Net Delay                 | 1.946(92%)       |
+| Clock Skew                | 0.000            |
+| Slack                     | 7.904            |
+| Clock Uncertainty         | 0.000            |
+| Clock Relationship        | Safely Timed     |
+| Clock Delay Group         | Different Group  |
+| Logic Levels              | 1                |
+| Routes                    | NA               |
+| Logical Path              | LUT2/A[0]/Eq[0]  |
+| Start Point Clock         | input port clock |
+| End Point Clock           |                  |
+| DSP Block                 | None             |
+| RAM Registers             | None-None        |
+| IO Crossings              | 0                |
+| Config Crossings          | 0                |
+| SLR Crossings             | 0                |
+| PBlocks                   | 0                |
+| High Fanout               | 0                |
+| ASYNC REG                 | 0                |
+| Dont Touch                | 0                |
+| Mark Debug                | 0                |
+| Start Point Pin Primitive | A[0]             |
+| End Point Pin Primitive   | Eq[0]            |
+| Start Point Pin           | A[0]             |
+| End Point Pin             | Eq[0]            |
++---------------------------+------------------+
+* Bounding box calculated as % of dimensions for the target device (308, 299)
+
+
+2. Logic Level Distribution
+---------------------------
+
++-----------------+-------------+---+
+| End Point Clock | Requirement | 1 |
++-----------------+-------------+---+
+| (none)          | 10.000ns    | 3 |
++-----------------+-------------+---+
+* Columns represent the logic levels per end point clock
+** Distribution is for top worst 3 paths
+
+
+3. Placer Final Level Congestion Reporting
+------------------------------------------
+
++-----------+------+-------+------------+--------+---------------+----------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Congestion | Window | Combined LUTs | Avg LUT Inputs | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------+--------+---------------+----------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No congestion windows are found above level 5
+
+
+4. Initial Estimated Router Congestion Reporting
+------------------------------------------------
+
++-----------+------+-------+------------------+--------+---------------+----------------+-----+--------+------+------+------+-----+-------+-----+------------+
+| Direction | Type | Level | Percentage Tiles | Window | Combined LUTs | Avg LUT Inputs | LUT | LUTRAM | Flop | MUXF | RAMB | DSP | CARRY | SRL | Cell Names |
++-----------+------+-------+------------------+--------+---------------+----------------+-----+--------+------+------+------+-----+-------+-----+------------+
+* No router congested regions found.
+** No initial estimated congestion windows are found above level 5
+
+

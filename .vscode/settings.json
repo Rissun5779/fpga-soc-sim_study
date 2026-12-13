@@ -1,0 +1,10 @@
+{
+    "files.exclude": {
+        "**/obj_dir": true,
+        "**/build_vivado": true,
+        "**/.Xil": true
+    },
+    "verilog.linting.linter": "verilator",
+    "verilog.linting.verilator.arguments": "--Wall -I./RTL",
+    "ctags-companion.command": "ctags -R --languages=SystemVerilog,Verilog -f .tags RTL/"
+}

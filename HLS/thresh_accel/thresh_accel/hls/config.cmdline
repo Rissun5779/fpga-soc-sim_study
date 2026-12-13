@@ -1,0 +1,3 @@
+relativeroot=/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel
+original_argv=--mode hls --impl --config /media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/hls_config.cfg --work_dir thresh_accel 
+

@@ -1,0 +1,110 @@
+
+
+================================================================
+== Synthesis Summary Report of 'hls_comp1'
+================================================================
++ General Information: 
+    * Date:           Sun Dec 13 18:43:38 2026
+    * Version:        2026.1 (Build 6493734 on Jun 16 2026)
+    * Project:        thresh_accel
+    * Solution:       hls
+    * Product family: zynq
+    * Target device:  xc7z020-clg400-1
+    
+
+* Performance & Resource Estimates: 
++-------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|   Modules   | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |          |     |
+|   & Loops   | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF|    LUT   | URAM|
++-------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|+ hls_comp1  |     -|              -|         -|        1|     -|        no|        0|  0.000|  6.32|     -|   -|  -|  12 (~0%)|    -|
++-------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++------+---------+-----------+----------+
+| Port | Mode    | Direction | Bitwidth |
++------+---------+-----------+----------+
+| A    | ap_none | in        | 1        |
+| B    | ap_none | in        | 1        |
+| Eq   | ap_none | out       | 1        |
+| Gt   | ap_none | out       | 1        |
+| Ls   | ap_none | out       | 1        |
++------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+-------------+
+| Argument | Direction | Datatype    |
++----------+-----------+-------------+
+| A        | in        | ap_uint<1>  |
+| B        | in        | ap_uint<1>  |
+| Gt       | out       | ap_uint<1>& |
+| Eq       | out       | ap_uint<1>& |
+| Ls       | out       | ap_uint<1>& |
++----------+-----------+-------------+
+
+* SW-to-HW Mapping
++----------+--------------+---------+
+| Argument | HW Interface | HW Type |
++----------+--------------+---------+
+| A        | A            | port    |
+| B        | B            | port    |
+| Gt       | Gt           | port    |
+| Eq       | Eq           | port    |
+| Ls       | Ls           | port    |
++----------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++---------------------+-----+--------+------------+-----+------+---------+
+| Name                | DSP | Pragma | Variable   | Op  | Impl | Latency |
++---------------------+-----+--------+------------+-----+------+---------+
+| + hls_comp1         | 0   |        |            |     |      |         |
+|   xor_ln15_fu_67_p2 |     |        | xor_ln15   | xor | auto | 0       |
+|   Gt                |     |        | and_ln15   | and | auto | 0       |
+|   xor_ln16_fu_80_p2 |     |        | xor_ln16   | xor | auto | 0       |
+|   Eq                |     |        | xor_ln16_1 | xor | auto | 0       |
+|   xor_ln17_fu_93_p2 |     |        | xor_ln17   | xor | auto | 0       |
+|   Ls                |     |        | and_ln17   | and | auto | 0       |
++---------------------+-----+--------+------------+-----+------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+--------------------------+---------------------------------------+
+| Type      | Options                  | Location                              |
++-----------+--------------------------+---------------------------------------+
+| INTERFACE | ap_ctrl_none port=return | in hls_comp1 (../thresh_accel.cpp:8)  |
+| INTERFACE | ap_none port=A           | in hls_comp1 (../thresh_accel.cpp:9)  |
+| INTERFACE | ap_none port=B           | in hls_comp1 (../thresh_accel.cpp:10) |
+| INTERFACE | ap_none port=Gt          | in hls_comp1 (../thresh_accel.cpp:11) |
+| INTERFACE | ap_none port=Eq          | in hls_comp1 (../thresh_accel.cpp:12) |
+| INTERFACE | ap_none port=Ls          | in hls_comp1 (../thresh_accel.cpp:13) |
++-----------+--------------------------+---------------------------------------+
+
+

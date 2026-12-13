@@ -1,0 +1,14 @@
+{
+    "0": {
+        "name": "hls_comp1",
+        "file": "thresh_accel.cpp",
+        "fileloc": "4",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "3"
+    }
+}
