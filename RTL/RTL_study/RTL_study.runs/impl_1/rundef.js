@@ -28,9 +28,9 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 // pre-commands:
-ISETouchFile( "write_bitstream", "begin" );
+ISETouchFile( "init_design", "begin" );
 ISEStep( "vivado",
-         "-log Comparator1.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Comparator1.tcl -notrace" );
+         "-log CompratorN.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source CompratorN.tcl -notrace" );
 
 
 

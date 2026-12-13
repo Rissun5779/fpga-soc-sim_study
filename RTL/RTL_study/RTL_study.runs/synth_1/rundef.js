@@ -28,7 +28,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log Comparator1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Comparator1.tcl" );
+         "-log CompratorN.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source CompratorN.tcl" );
 
 
 

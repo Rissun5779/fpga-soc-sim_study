@@ -37,4 +37,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log Comparator1.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Comparator1.tcl
+EAStep vivado -log CompratorN.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source CompratorN.tcl

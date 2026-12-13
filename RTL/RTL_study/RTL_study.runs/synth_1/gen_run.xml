@@ -1,18 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1797155229">
-  <File Type="VDS-TIMING-PB" Name="Comparator1_timing_summary_synth.pb"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="Comparator1_timing_summary_synth.rpt"/>
-  <File Type="RDS-DCP" Name="Comparator1.dcp"/>
-  <File Type="RDS-UTIL-PB" Name="Comparator1_utilization_synth.pb"/>
-  <File Type="RDS-UTIL" Name="Comparator1_utilization_synth.rpt"/>
-  <File Type="RDS-PROPCONSTRS" Name="Comparator1_drc_synth.rpt"/>
-  <File Type="RDS-RDS" Name="Comparator1.vds"/>
-  <File Type="REPORTS-TCL" Name="Comparator1_reports.tcl"/>
-  <File Type="PA-TCL" Name="Comparator1.tcl"/>
+<GenRun Id="synth_1" LaunchPart="xc7z020clg400-1" LaunchTime="1797163546">
+  <File Type="VDS-TIMING-PB" Name="CompratorN_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="CompratorN_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="CompratorN.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="CompratorN_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="CompratorN_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="CompratorN_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="CompratorN.vds"/>
+  <File Type="REPORTS-TCL" Name="CompratorN_reports.tcl"/>
+  <File Type="PA-TCL" Name="CompratorN.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/CompratorN.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/Comparator1.sv">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -20,8 +28,7 @@
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="Comparator1"/>
-      <Option Name="TopAutoSet" Val="TRUE"/>
+      <Option Name="TopModule" Val="CompratorN"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
@@ -44,9 +51,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2026"/>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>

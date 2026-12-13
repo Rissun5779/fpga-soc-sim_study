@@ -67,7 +67,8 @@
           "platform:/resource/verilator-virt-fpga/Targets/rtl/work/hls_comp1.v?@syn/verilog",
           "platform:/resource/verilator-virt-fpga/Targets/rtl/work/glbl.v?@xsim",
           "platform:/resource/verilator-virt-fpga/Targets/rtl/work/tb_Comparator1.sv",
-          "platform:/resource/verilator-virt-fpga/Targets/rtl/work/Comparator1.sv"
+          "platform:/resource/verilator-virt-fpga/Targets/rtl/work/Comparator1.sv",
+          "platform:/resource/verilator-virt-fpga/Targets/rtl/work/CompratorN.sv"
         ],
         "includePaths": [],
         "includeFallbackToLocalDirectory": false,
@@ -816,6 +817,18 @@
           "target": "rtl"
         }
       },
+      "platform:/resource/verilator-virt-fpga/Targets/rtl/work/CompratorN.sv": {
+        "root": {
+          "project": "verilator-virt-fpga",
+          "version": "default",
+          "target": "rtl"
+        },
+        "actual": {
+          "project": "verilator-virt-fpga",
+          "version": "default",
+          "target": "rtl"
+        }
+      },
       "platform:/resource/verilator-virt-fpga/Targets/rtl/work/hls_comp1.vhd?@hdl/vhdl": {
         "root": {
           "project": "verilator-virt-fpga",
@@ -1234,6 +1247,11 @@
       "type": 1
     },
     {
+      "source": "platform:/resource/verilator-virt-fpga/Targets/rtl/work/CompratorN.sv",
+      "target": "file:///media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/CompratorN.sv",
+      "type": 1
+    },
+    {
       "source": "platform:/resource/verilator-virt-fpga/Targets/rtl/work/hls_comp1.vhd?@hdl/vhdl",
       "target": "file:///media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/ip/hdl/vhdl/hls_comp1.vhd",
       "type": 1
@@ -1561,6 +1579,11 @@
       "isLibraryFile": false
     },
     "platform:/resource/verilator-virt-fpga/Targets/rtl/work/Comparator1.sv": {
+      "library": null,
+      "version": "SystemVerilog",
+      "isLibraryFile": false
+    },
+    "platform:/resource/verilator-virt-fpga/Targets/rtl/work/CompratorN.sv": {
       "library": null,
       "version": "SystemVerilog",
       "isLibraryFile": false
@@ -1965,6 +1988,11 @@
         "type": 1
       },
       {
+        "source": "platform:/resource/verilator-virt-fpga/Targets/rtl/work/CompratorN.sv",
+        "target": "file:///media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/CompratorN.sv",
+        "type": 1
+      },
+      {
         "source": "platform:/resource/verilator-virt-fpga/Targets/rtl/work/hls_comp1.vhd?@hdl/vhdl",
         "target": "file:///media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/ip/hdl/vhdl/hls_comp1.vhd",
         "type": 1
@@ -2076,6 +2104,7 @@
     "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.sim/sim_1/behav/xsim/glbl.v",
     "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sim_1/new/tb_Comparator1.sv",
     "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/Comparator1.sv",
+    "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/CompratorN.sv",
     "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/ip/hdl/vhdl/hls_comp1.vhd",
     "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_sim_netlist.vhdl",
     "/media/rissun57/Data1/verilator-virt-fpga/HLS/thresh_accel/thresh_accel/hls/impl/verilog/project.cache/ip/2026.1/4/d/4d4d9719da34f40e/bd_0_hls_inst_0_stub.vhdl",

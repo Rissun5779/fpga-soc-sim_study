@@ -289,6 +289,11 @@
           "path": "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/Comparator1.sv",
           "hdlVersion": "SystemVerilog",
           "kind": "COMPILE_FILE"
+        },
+        {
+          "path": "/media/rissun57/Data1/verilator-virt-fpga/RTL/RTL_study/RTL_study.srcs/sources_1/new/CompratorN.sv",
+          "hdlVersion": "SystemVerilog",
+          "kind": "COMPILE_FILE"
         }
       ],
       "overrideDirectives": {},

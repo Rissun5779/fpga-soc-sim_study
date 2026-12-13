@@ -7,4 +7,4 @@
 # Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 #
 
-vivado -log Comparator1.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Comparator1.tcl -notrace
+vivado -log CompratorN.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source CompratorN.tcl -notrace
